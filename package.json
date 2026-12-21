@@ -14,26 +14,26 @@
   },
   "private": true,
   "dependencies": {
-    "@fastify/cookie": "^11.1.5",
+    "@fastify/cookie": "^11.1.6",
     "@fastify/cors": "^11.4.3",
     "@fastify/rate-limit": "^11.3.0",
     "@fastify/static": "^11.0.0",
-    "argon2": "^0.45.2",
+    "argon2": "^0.45.3",
     "better-sqlite3": "^13.2.0",
     "dotenv": "^18.0.10",
-    "fastify": "^5.12.8",
+    "fastify": "^5.12.10",
     "https-proxy-agent": "^9.1.0",
     "jose": "^6.3.1",
     "nanoid": "^6.0.2",
     "pino": "^10.4.0",
-    "playwright": "^1.66.0",
+    "playwright": "^1.66.1",
     "socks": "^2.8.11",
     "socks-proxy-agent": "^10.1.0"
   },
   "devDependencies": {
     "@types/better-sqlite3": "^9.6.0",
     "@types/node": "^26.6.12",
-    "tsx": "^4.23.15",
-    "typescript": "^7.0.2"
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2"
   }
 }
